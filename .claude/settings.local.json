@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('jest config:', d.get\\('jest', 'NOT FOUND'\\)\\); print\\('scripts:', d.get\\('scripts',{}\\)\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(mkdir -p C:/Users/Franco/Desktop/AI4Devs/AI4Devs-tdd-202602-Seniors/.claude/agents)",
+      "Bash(mkdir -p C:/Users/Franco/Desktop/AI4Devs/AI4Devs-tdd-202602-Seniors/.claude/commands)",
+      "Bash(mkdir -p C:/Users/Franco/Desktop/AI4Devs/prompts)",
+      "Bash(mkdir -p C:/Users/Franco/Desktop/AI4Devs/AI4Devs-tdd-202602-Seniors/backend/src/test)",
+      "Bash(npx jest *)",
+      "Bash(npm install *)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
